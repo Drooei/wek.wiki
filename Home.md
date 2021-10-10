@@ -1,1 +1,1 @@
-Welcome to the weke wiki!
+Welcome to the WEK wiki!

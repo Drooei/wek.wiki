@@ -10,9 +10,9 @@
 
 2.1 We are WEK Network GmbH, a company registered in Switzerland. Our registered office is at WEK Network GmbH, Gotthardstrasse 26, 6300 Zug, Switzerland.
 
-2.2 For any questions or problems relating to our Platform, our products or services, or these terms, you can contact us by emailing our customer service team at Business@vk.to or writing to us at WEK Network GmbH, Gotthardstrasse 26, 6300 Zug, Switzerland.
+2.2 For any questions or problems relating to our Platform, our products or services, or these terms, you can contact us by emailing our customer service team at support@vke.to or writing to us at WEK Network GmbH, Gotthardstrasse 26, 6300 Zug, Switzerland.
 
-2.3 As part of providing the Platform, we may need to provide you with certain communications, such as service announcements and administrative messages. If you wish to opt out from receiving such communications, which may affect your use of our Platform, please contact our customer service team at Business@vk.to.
+2.3 As part of providing the Platform, we may need to provide you with certain communications, such as service announcements and administrative messages. If you wish to opt out from receiving such communications, which may affect your use of our Platform, please contact our customer service team at support@vke.to.
 
 2.4 If we have to contact you, we will do so by writing to you at the email address you provided to us.
 

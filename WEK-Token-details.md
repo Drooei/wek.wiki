@@ -34,7 +34,7 @@ ERC20 token: Yes.
 
 Role of Token: Enable trade of data between data owners and buyers.
 
-Crowdsale date: Oct 15th to Nov 30th.
+Crowdsale date: Oct 15th to Nov 15th.
 
 Token distribution date: Once the crowdfunding ends within 15 days.
 

@@ -10,19 +10,15 @@ Website: ​ https://vke.ac/
 
 Soft cap: 17.28M
 
-No of tokens being sold at : 13.61M tokens.
+No of tokens being sold at : 17.28M tokens.
 
 Percentage of total supply: 25%.
 
-Pre-sale price 1 period: 0.00005ETH @ WEK.
-
-Pre-sale price 2 period: 0.000065ETH @ WEK.
-
-Pre-sale price 3 period: 0.000075ETH @ WEK.
+ETH exchange ratio 1: 50000 WEK
 
 Payment methods: Ethereum (“ETH”).
 
-No of tokens being sold at presale: 13.61M tokens.
+No of tokens being sold at presale: 17.28M tokens.
 
 Percentage of total supply: 25%.
 
@@ -36,7 +32,7 @@ Role of Token: Enable trade of data between data owners and buyers.
 
 Crowdsale date: Oct 15th to Nov 15th.
 
-Token distribution date: Once the crowdfunding ends within 15 days.
+Successfully participate in the recognition of WEK and automatically transfer to the user's ETH wallet address.
 
 Country of origin: Switzerland
 
